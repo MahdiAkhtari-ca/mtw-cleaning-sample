@@ -1,0 +1,901 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>MTW Cleaning Services — House &amp; Commercial Cleaning in Vancouver</title>
+<meta name="description" content="MTW Cleaning Services in Vancouver. Residential, deep, move-in/move-out and commercial cleaning. Rated 4.9 stars from 29 reviews. Run by Maria Macias." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#f3f7f6;
+    --bg-soft:#e8f2f0;
+    --surface:#ffffff;
+    --surface-2:#eef6f4;
+    --ink:#0f2b2a;
+    --ink-2:#3d5a57;
+    --ink-3:#6b8783;
+    --line:#d9e8e4;
+    --teal:#0e7a72;
+    --teal-deep:#0a3f3b;
+    --teal-bright:#12a594;
+    --mint:#cdeee8;
+    --sun:#f5b81e;
+    --sun-soft:#fff3d1;
+    --radius:20px;
+    --shadow:0 18px 40px rgba(10,63,59,.12);
+    --shadow-sm:0 6px 18px rgba(10,63,59,.08);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0a1f1e;
+      --bg-soft:#0e2a28;
+      --surface:#122e2c;
+      --surface-2:#173936;
+      --ink:#eef8f6;
+      --ink-2:#b9d4d0;
+      --ink-3:#87a8a3;
+      --line:#234743;
+      --teal:#2ec4b0;
+      --teal-deep:#d7f3ee;
+      --teal-bright:#2ec4b0;
+      --mint:#173f3a;
+      --sun:#f5b81e;
+      --sun-soft:#3a2f0d;
+      --shadow:0 18px 40px rgba(0,0,0,.45);
+      --shadow-sm:0 6px 18px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Plus Jakarta Sans",system-ui,-apple-system,Segoe UI,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.55;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0}
+  h2{font-size:clamp(1.9rem,4.5vw,2.9rem);font-weight:800}
+  .lede{color:var(--ink-2);font-size:1.08rem;max-width:56ch}
+  .stars{color:var(--sun);letter-spacing:.08em;font-size:.95rem;white-space:nowrap}
+
+  /* sample bar */
+  .sample-bar{background:var(--teal-deep);color:#eafffb;font-size:.86rem}
+  @media (prefers-color-scheme: dark){.sample-bar{background:#061514;color:#bfeee6}}
+  .sample-bar .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;padding-top:9px;padding-bottom:9px}
+  .sample-bar p{margin:0}
+  .sample-bar button{background:transparent;border:1px solid rgba(255,255,255,.35);color:inherit;border-radius:999px;padding:4px 14px;cursor:pointer;font:inherit;font-size:.8rem;min-height:36px;flex:none}
+
+  /* header */
+  header.site{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;gap:20px;padding-top:12px;padding-bottom:12px}
+  .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;font-size:1.06rem;line-height:1.1}
+  .brand small{display:block;font-weight:600;font-size:.72rem;color:var(--teal);letter-spacing:.14em;text-transform:uppercase}
+  .mark{width:44px;height:44px;border-radius:13px;background:var(--teal);color:#fff;display:grid;place-items:center;flex:none}
+  .mark svg{width:24px;height:24px}
+  .nav-links{display:flex;gap:4px;margin-left:auto}
+  .nav-links a{text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 13px;border-radius:999px;color:var(--ink-2)}
+  .nav-links a:hover{background:var(--surface-2);color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:transform .15s ease,background .15s ease}
+  .btn:active{transform:scale(.98)}
+  .btn-primary{background:var(--teal);color:#fff;padding:13px 24px;font-size:.98rem;box-shadow:var(--shadow-sm)}
+  .btn-primary:hover{background:var(--teal-bright)}
+  .btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line);padding:12px 22px;font-size:.98rem}
+  .btn-ghost:hover{border-color:var(--teal)}
+  .nav .btn{margin-left:8px;padding:11px 20px}
+  .burger{display:none;margin-left:auto;background:var(--surface);border:1.5px solid var(--line);border-radius:12px;width:44px;height:44px;cursor:pointer;place-items:center}
+  .burger svg{width:22px;height:22px}
+  .mobile-menu{display:none;border-top:1px solid var(--line);padding:10px 20px 16px;background:var(--bg)}
+  .mobile-menu a{display:block;padding:12px 6px;font-weight:700;text-decoration:none;border-bottom:1px solid var(--line)}
+  .mobile-menu a:last-child{border-bottom:0}
+  .mobile-menu.open{display:block}
+  @media (max-width:860px){.nav-links,.nav .btn{display:none}.burger{display:grid}}
+
+  /* hero */
+  .hero{padding:44px 0 30px;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center}
+  @media (max-width:920px){.hero-grid{grid-template-columns:1fr}}
+  .pill{display:inline-flex;align-items:center;gap:9px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 14px 7px 9px;font-size:.86rem;font-weight:700;box-shadow:var(--shadow-sm)}
+  .pill .dot{width:9px;height:9px;border-radius:50%;background:var(--teal-bright);flex:none}
+  .hero h1{font-size:clamp(2.5rem,6vw,4.1rem);font-weight:800;margin:20px 0 16px}
+  .hero h1 em{font-style:normal;color:var(--teal);position:relative;white-space:nowrap}
+  .hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.32em;background:var(--mint);z-index:-1;border-radius:4px}
+  .hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+  .hero-points{display:flex;gap:18px;flex-wrap:wrap;margin-top:24px;color:var(--ink-2);font-weight:600;font-size:.93rem}
+  .hero-points span{display:inline-flex;gap:7px;align-items:center}
+  .hero-points svg{width:17px;height:17px;color:var(--teal);flex:none}
+  .hero-media{position:relative}
+  .hero-media .photo{border-radius:28px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3.1}
+  .hero-media .photo img{width:100%;height:100%;object-fit:cover}
+  .float-card{position:absolute;background:var(--surface);border-radius:16px;box-shadow:var(--shadow);padding:13px 16px;display:flex;gap:11px;align-items:center}
+  .float-card .ic{width:40px;height:40px;border-radius:11px;background:var(--sun-soft);display:grid;place-items:center;font-size:1.05rem;flex:none}
+  .float-card b{display:block;font-size:.95rem;line-height:1.2}
+  .float-card small{color:var(--ink-3);font-weight:600}
+  .fc-rating{left:-14px;bottom:34px}
+  .fc-next{right:-8px;top:22px}
+  @media (max-width:520px){.fc-rating{left:8px;bottom:12px}.fc-next{right:8px;top:10px}}
+
+  /* strip */
+  .strip{background:var(--teal-deep);color:#eafffb;margin-top:44px}
+  @media (prefers-color-scheme: dark){.strip{background:#061514}}
+  .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding-top:22px;padding-bottom:22px}
+  @media (max-width:760px){.strip .wrap{grid-template-columns:repeat(2,1fr);gap:18px 10px}}
+  .stat b{font-size:1.55rem;display:block;line-height:1.1}
+  .stat span{opacity:.75;font-size:.88rem;font-weight:600}
+
+  section{padding:64px 0 8px}
+  .sec-head{max-width:640px;margin-bottom:30px}
+  .sec-head h2{margin-bottom:10px}
+
+  /* services */
+  .svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  @media (max-width:760px){.svc-grid{grid-template-columns:1fr}}
+  .svc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+  .svc .ph{aspect-ratio:16/8.2;overflow:hidden}
+  .svc .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .svc:hover .ph img{transform:scale(1.04)}
+  .svc .body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .svc h3{font-size:1.32rem;font-weight:800}
+  .svc p{margin:0;color:var(--ink-2)}
+  .svc ul{margin:2px 0 6px;padding:0;list-style:none;display:grid;gap:6px;color:var(--ink-2);font-size:.94rem}
+  .svc ul li{display:flex;gap:8px}
+  .svc ul svg{width:16px;height:16px;color:var(--teal);flex:none;margin-top:3px}
+  .svc .go{margin-top:auto;align-self:flex-start;background:none;border:0;color:var(--teal);font-weight:800;font-family:inherit;font-size:.97rem;cursor:pointer;padding:10px 4px;min-height:44px}
+  .svc .tag{align-self:flex-start;background:var(--mint);color:var(--teal-deep);font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 11px;border-radius:999px}
+  @media (prefers-color-scheme: dark){.svc .tag{color:#bfeee6}}
+
+  /* builder */
+  .builder{background:var(--surface);border:1px solid var(--line);border-radius:26px;box-shadow:var(--shadow-sm);display:grid;grid-template-columns:1.25fr .85fr;overflow:hidden}
+  @media (max-width:920px){.builder{grid-template-columns:1fr}}
+  .builder .form-side{padding:28px}
+  .builder .sum-side{background:var(--teal-deep);color:#eafffb;padding:28px;display:flex;flex-direction:column;gap:14px}
+  @media (prefers-color-scheme: dark){.builder .sum-side{background:#061514}}
+  .step-label{font-weight:800;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin:22px 0 10px}
+  .step-label:first-child{margin-top:0}
+  .chips{display:flex;flex-wrap:wrap;gap:9px}
+  .chip{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:10px 17px;font-weight:700;font-family:inherit;font-size:.93rem;cursor:pointer;min-height:44px}
+  .chip:hover{border-color:var(--teal)}
+  .chip[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+  .chip.addon[aria-pressed="true"]{background:var(--teal-deep);border-color:var(--teal-deep)}
+  @media (prefers-color-scheme: dark){.chip.addon[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#06231f}}
+  .steppers{display:flex;gap:22px;flex-wrap:wrap}
+  .stepper{display:flex;align-items:center;gap:12px}
+  .stepper .lab{font-weight:700;font-size:.95rem}
+  .stepper .ctl{display:flex;align-items:center;gap:4px;background:var(--surface-2);border-radius:999px;padding:4px}
+  .stepper button{width:38px;height:38px;border-radius:50%;border:0;background:var(--surface);color:var(--ink);font-size:1.15rem;font-weight:800;cursor:pointer;display:grid;place-items:center;box-shadow:var(--shadow-sm)}
+  .stepper output{min-width:26px;text-align:center;font-weight:800;font-size:1.05rem}
+  .sum-side h3{font-size:1.35rem}
+  .sum-line{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.16);font-size:.96rem}
+  .sum-line span{opacity:.72}
+  .sum-line b{text-align:right}
+  .sum-time{background:rgba(255,255,255,.09);border-radius:14px;padding:14px 16px}
+  .sum-time b{font-size:1.25rem;display:block}
+  .sum-includes{font-size:.92rem;opacity:.92;margin:0;padding-left:18px;display:grid;gap:4px}
+  .sum-side .btn{background:#fff;color:#0a3f3b;width:100%;padding:14px;font-size:1rem}
+  .sum-side .btn:hover{background:var(--mint)}
+  .copied{font-size:.88rem;font-weight:700;min-height:1.3em;text-align:center}
+  .fineprint{font-size:.83rem;opacity:.65;margin:0}
+
+  /* before-after */
+  .ba{position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:16/9.5;touch-action:none;user-select:none}
+  .ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ba .before{filter:grayscale(.75) brightness(.72) contrast(.92)}
+  .ba .after-wrap{position:absolute;inset:0;overflow:hidden}
+  .ba .handle{position:absolute;top:0;bottom:0;width:3px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.15);cursor:ew-resize}
+  .ba .knob{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:#fff;color:#0a3f3b;display:grid;place-items:center;font-weight:800;box-shadow:var(--shadow);font-size:.8rem}
+  .ba .tagb{position:absolute;top:14px;font-size:.76rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:rgba(6,30,28,.65);color:#fff;padding:6px 12px;border-radius:999px}
+  .ba .tagb.l{left:14px}.ba .tagb.r{right:14px;background:var(--teal)}
+
+  /* included tabs */
+  .tabs{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:20px}
+  .tab{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:11px 20px;font-weight:700;font-family:inherit;cursor:pointer;font-size:.95rem;min-height:44px}
+  .tab[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .tab-panel{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;align-items:stretch}
+  @media (max-width:820px){.tab-panel{grid-template-columns:1fr}}
+  .tab-panel .ph{border-radius:var(--radius);overflow:hidden;min-height:260px}
+  .tab-panel .ph img{width:100%;height:100%;object-fit:cover}
+  .check-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .check-card h3{font-size:1.25rem;margin-bottom:14px}
+  .check-card ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+  @media (max-width:520px){.check-card ul{grid-template-columns:1fr}}
+  .check-card li{display:flex;gap:9px;color:var(--ink-2);font-size:.96rem}
+  .check-card svg{width:17px;height:17px;color:var(--teal);flex:none;margin-top:3px}
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media (max-width:820px){.steps{grid-template-columns:1fr}}
+  .stepc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .stepc .num{width:46px;height:46px;border-radius:50%;background:var(--mint);color:var(--teal-deep);display:grid;place-items:center;font-weight:800;font-size:1.1rem;margin-bottom:14px}
+  @media (prefers-color-scheme: dark){.stepc .num{color:#bfeee6}}
+  .stepc h3{font-size:1.15rem;margin-bottom:7px}
+  .stepc p{margin:0;color:var(--ink-2);font-size:.96rem}
+
+  /* maria */
+  .maria{display:grid;grid-template-columns:.92fr 1.08fr;gap:36px;align-items:center;background:var(--surface-2);border-radius:28px;padding:34px}
+  @media (max-width:820px){.maria{grid-template-columns:1fr;padding:24px}}
+  .maria .ph{border-radius:20px;overflow:hidden;aspect-ratio:4/3}
+  .maria .ph img{width:100%;height:100%;object-fit:cover}
+  .maria h2{margin-bottom:12px}
+  .maria p{color:var(--ink-2);margin:0 0 12px}
+  .sig{font-family:"Caveat",cursive;font-size:1.9rem;color:var(--teal);transform:rotate(-2deg);display:inline-block;margin-top:4px}
+
+  /* reviews */
+  .rev-head{display:flex;gap:26px;align-items:center;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;margin-bottom:18px}
+  .rev-head .big{font-size:3.2rem;font-weight:800;line-height:1}
+  .bars{flex:1;min-width:230px;display:grid;gap:6px}
+  .bar-row{display:grid;grid-template-columns:34px 1fr 30px;gap:10px;align-items:center;font-size:.85rem;font-weight:700;color:var(--ink-2)}
+  .bar-track{height:9px;background:var(--surface-2);border-radius:99px;overflow:hidden}
+  .bar-fill{height:100%;background:var(--sun);border-radius:99px}
+  .themes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media (max-width:820px){.themes{grid-template-columns:1fr}}
+  .theme{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .theme .stars{font-size:1.05rem}
+  .theme h3{font-size:1.08rem;margin:9px 0 6px}
+  .theme p{margin:0;color:var(--ink-2);font-size:.95rem}
+
+  /* areas + faq */
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+  @media (max-width:860px){.two-col{grid-template-columns:1fr}}
+  .area-chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+  .area-chips span{background:var(--surface);border:1px solid var(--line);padding:9px 15px;border-radius:999px;font-weight:600;font-size:.92rem}
+  details.faq{background:var(--surface);border:1px solid var(--line);border-radius:16px;margin-bottom:10px;overflow:hidden}
+  details.faq summary{cursor:pointer;font-weight:700;padding:16px 20px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:52px}
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"+";font-size:1.4rem;color:var(--teal);font-weight:800;line-height:1}
+  details.faq[open ] summary::after{content:"–"}
+  details.faq .a{padding:0 20px 18px;color:var(--ink-2)}
+
+  /* final cta */
+  .cta{background:var(--teal);border-radius:28px;color:#fff;padding:44px 34px;text-align:center;margin-top:64px}
+  .cta h2{color:#fff;margin-bottom:10px}
+  .cta p{opacity:.88;max-width:52ch;margin:0 auto 24px}
+  .cta .btn{background:#fff;color:#0a3f3b;padding:15px 30px;font-size:1.02rem}
+  .cta .btn:hover{background:var(--mint)}
+  footer{padding:38px 0 30px;color:var(--ink-3);font-size:.9rem}
+  footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:24px}
+  footer b{color:var(--ink)}
+  .to-top{position:fixed;right:16px;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));width:48px;height:48px;border-radius:50%;border:0;background:var(--teal-deep);color:#fff;cursor:pointer;box-shadow:var(--shadow);display:none;place-items:center;z-index:60}
+  @media (prefers-color-scheme: dark){.to-top{background:var(--teal);color:#06231f}}
+  .to-top.show{display:grid}
+  .to-top svg{width:20px;height:20px}
+</style>
+</head>
+<body>
+
+<div class="sample-bar" id="sampleBar">
+  <div class="wrap">
+    <p><strong>Sample homepage</strong> — a free preview built for MTW Cleaning Services. Your own photos, phone number and booking details would go here.</p>
+    <button type="button" id="dismissBar" aria-label="Dismiss sample notice">Got it</button>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="MTW Cleaning Services home">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.9L12 15.5l-1.9-4.6L5.5 9l4.6-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg>
+      </span>
+      <span>MTW<small>Cleaning Services</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#builder">Build your clean</a>
+      <a href="#included">What's included</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary" href="#builder">Book a cleaning</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+    <a href="#services">Services</a>
+    <a href="#builder">Build your clean</a>
+    <a href="#included">What's included</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#faq">FAQ</a>
+    <a href="#builder">Book a cleaning</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill"><span class="dot"></span> Now booking in Vancouver &amp; North Vancouver</span>
+        <h1>Come home to a <em>spotless</em> home.</h1>
+        <p class="lede">MTW Cleaning Services takes cleaning off your list — kitchens that sparkle, bathrooms that shine, and floors you can walk on barefoot. One-time deep cleans, regular visits, and move-in / move-out cleans, done with care by a local team you can trust.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#builder">Build your clean</a>
+          <a class="btn btn-ghost" href="#services">See services</a>
+        </div>
+        <div class="hero-points">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> We bring all supplies</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Flexible scheduling</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> No contracts for regular cleans</span>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="photo"><img src="assets/hero.png" alt="An MTW cleaner wiping down a kitchen island in a bright, sunlit Vancouver home" /></div>
+        <div class="float-card fc-rating">
+          <span class="ic" aria-hidden="true">★</span>
+          <span><b>4.9 out of 5</b><small>29 reviews on Marketplace</small></span>
+        </div>
+        <div class="float-card fc-next">
+          <span class="ic" aria-hidden="true">✓</span>
+          <span><b>Homes, condos &amp; offices</b><small>One-time or recurring</small></span>
+        </div>
+      </div>
+    </div>
+    <div class="strip" aria-label="MTW at a glance">
+      <div class="wrap">
+        <div class="stat"><b>4.9 ★</b><span>Average rating</span></div>
+        <div class="stat"><b>29</b><span>Client reviews</span></div>
+        <div class="stat"><b>4</b><span>Cleaning services</span></div>
+        <div class="stat"><b>2</b><span>Cities served — Van &amp; North Van</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Cleaning for every kind of busy</h2>
+        <p class="lede">Pick the clean that fits your week. Every visit follows the same careful checklist — and you can add the extras that matter to you.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc">
+          <div class="ph"><img src="assets/living.jpg" alt="A freshly cleaned Vancouver condo living room with floor-to-ceiling windows overlooking the marina" loading="lazy" /></div>
+          <div class="body">
+            <span class="tag">Most booked</span>
+            <h3>Residential Cleaning</h3>
+            <p>Regular upkeep for houses, condos and apartments — so your home stays guest-ready without eating your weekends.</p>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Weekly, bi-weekly or monthly visits</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Kitchens, bathrooms, bedrooms &amp; living areas</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Same trusted cleaner whenever possible</li>
+            </ul>
+            <button class="go" type="button" data-goto-service="Residential">Build this clean →</button>
+          </div>
+        </article>
+        <article class="svc">
+          <div class="ph"><img src="assets/bathroom.png" alt="A spotless white bathroom with a glass shower and gleaming fixtures after a deep clean" loading="lazy" /></div>
+          <div class="body">
+            <span class="tag">Top to bottom</span>
+            <h3>Deep Cleaning</h3>
+            <p>The full reset. We get into the corners regular cleaning skips — behind, under and inside — until the whole place feels new again.</p>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Inside oven, fridge and cabinets on request</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Grout, baseboards, vents and fixtures detailed</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Perfect before starting a regular schedule</li>
+            </ul>
+            <button class="go" type="button" data-goto-service="Deep Clean">Build this clean →</button>
+          </div>
+        </article>
+        <article class="svc">
+          <div class="ph"><img src="assets/moveout.jpg" alt="An empty apartment with moving boxes, a ladder and cleaning supplies ready for a move-out clean" loading="lazy" /></div>
+          <div class="body">
+            <span class="tag">Deposit-friendly</span>
+            <h3>Move-In / Move-Out Cleaning</h3>
+            <p>Leaving a rental or starting fresh in a new place? We clean the empty home top to bottom so handover day is one less thing to worry about.</p>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Landlord &amp; inspection-ready checklist</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Inside all cupboards, closets and appliances</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Booked around your key dates</li>
+            </ul>
+            <button class="go" type="button" data-goto-service="Move-In / Move-Out">Build this clean →</button>
+          </div>
+        </article>
+        <article class="svc">
+          <div class="ph"><img src="assets/commercial.jpg" alt="Two professional cleaners at work in a bright modern office, one wiping glass and one vacuuming" loading="lazy" /></div>
+          <div class="body">
+            <span class="tag">For workplaces</span>
+            <h3>Commercial Cleaning</h3>
+            <p>Offices, clinics, salons and small workplaces across Vancouver — cleaned on a schedule that never gets in your team's way.</p>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Desks, glass, washrooms and common areas</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Evenings and weekends available</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> One-off or recurring service plans</li>
+            </ul>
+            <button class="go" type="button" data-goto-service="Commercial">Build this clean →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUILDER -->
+  <section id="builder">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Build your clean</h2>
+        <p class="lede">Tap what you need and watch your visit come together. When it looks right, copy the summary and send it to MTW to book — it takes under a minute.</p>
+      </div>
+      <div class="builder">
+        <div class="form-side">
+          <p class="step-label">1 · Type of clean</p>
+          <div class="chips" id="svcChips" role="group" aria-label="Type of clean">
+            <button type="button" class="chip" data-service="Residential" aria-pressed="true">Residential</button>
+            <button type="button" class="chip" data-service="Deep Clean" aria-pressed="false">Deep Clean</button>
+            <button type="button" class="chip" data-service="Move-In / Move-Out" aria-pressed="false">Move-In / Move-Out</button>
+            <button type="button" class="chip" data-service="Commercial" aria-pressed="false">Commercial</button>
+          </div>
+          <p class="step-label">2 · How often?</p>
+          <div class="chips" id="freqChips" role="group" aria-label="Frequency">
+            <button type="button" class="chip" data-freq="One-time" aria-pressed="true">One-time</button>
+            <button type="button" class="chip" data-freq="Weekly" aria-pressed="false">Weekly</button>
+            <button type="button" class="chip" data-freq="Every 2 weeks" aria-pressed="false">Every 2 weeks</button>
+            <button type="button" class="chip" data-freq="Monthly" aria-pressed="false">Monthly</button>
+          </div>
+          <p class="step-label">3 · Your space</p>
+          <div class="steppers">
+            <div class="stepper">
+              <span class="lab" id="bedLab">Bedrooms</span>
+              <span class="ctl">
+                <button type="button" data-step="beds" data-dir="-1" aria-label="Fewer bedrooms">−</button>
+                <output id="bedsOut" aria-labelledby="bedLab">2</output>
+                <button type="button" data-step="beds" data-dir="1" aria-label="More bedrooms">+</button>
+              </span>
+            </div>
+            <div class="stepper">
+              <span class="lab" id="bathLab">Bathrooms</span>
+              <span class="ctl">
+                <button type="button" data-step="baths" data-dir="-1" aria-label="Fewer bathrooms">−</button>
+                <output id="bathsOut" aria-labelledby="bathLab">1</output>
+                <button type="button" data-step="baths" data-dir="1" aria-label="More bathrooms">+</button>
+              </span>
+            </div>
+          </div>
+          <p class="step-label">4 · Add the extras</p>
+          <div class="chips" id="addonChips" role="group" aria-label="Extras">
+            <button type="button" class="chip addon" data-addon="Inside fridge" aria-pressed="false">Inside fridge</button>
+            <button type="button" class="chip addon" data-addon="Inside oven" aria-pressed="false">Inside oven</button>
+            <button type="button" class="chip addon" data-addon="Interior windows" aria-pressed="false">Interior windows</button>
+            <button type="button" class="chip addon" data-addon="Laundry &amp; folding" aria-pressed="false">Laundry &amp; folding</button>
+            <button type="button" class="chip addon" data-addon="Pet hair focus" aria-pressed="false">Pet hair focus</button>
+            <button type="button" class="chip addon" data-addon="Inside cabinets" aria-pressed="false">Inside cabinets</button>
+          </div>
+        </div>
+        <div class="sum-side" aria-live="polite">
+          <h3>Your visit</h3>
+          <div>
+            <div class="sum-line"><span>Service</span><b id="sumService">Residential</b></div>
+            <div class="sum-line"><span>Frequency</span><b id="sumFreq">One-time</b></div>
+            <div class="sum-line"><span>Space</span><b id="sumSpace">2 bed · 1 bath</b></div>
+            <div class="sum-line"><span>Extras</span><b id="sumAddons">None</b></div>
+          </div>
+          <div class="sum-time">
+            <span style="opacity:.75;font-size:.85rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase">Estimated time on site</span>
+            <b id="sumTime">About 2–3 hours</b>
+          </div>
+          <div>
+            <p style="margin:0 0 8px;font-weight:800;font-size:.9rem;letter-spacing:.05em;text-transform:uppercase;opacity:.8">Always included</p>
+            <ul class="sum-includes" id="sumIncludes"></ul>
+          </div>
+          <button class="btn" type="button" id="copyBtn">Copy my booking request</button>
+          <p class="copied" id="copiedMsg" role="status"></p>
+          <p class="fineprint">Copy the summary and send it to MTW by message — Maria will confirm your time and the details personally. No payment is taken online.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEFORE / AFTER -->
+  <section id="difference">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>The MTW difference</h2>
+        <p class="lede">Drag the handle for an illustration of what a deep clean does to a kitchen — dull and lived-in on one side, MTW-finished on the other.</p>
+      </div>
+      <div class="ba" id="baSlider" role="slider" aria-label="Before and after cleaning comparison" aria-valuemin="0" aria-valuemax="100" aria-valuenow="55" tabindex="0">
+        <img class="before" src="assets/kitchen2.jpg" alt="" aria-hidden="true" />
+        <div class="after-wrap" id="baAfter" style="width:55%">
+          <img src="assets/kitchen2.jpg" alt="A sparkling clean white kitchen with sunlight reflecting off polished counters after an MTW deep clean" id="baAfterImg" />
+        </div>
+        <span class="tagb l">Before</span>
+        <span class="tagb r">After MTW</span>
+        <div class="handle" id="baHandle" style="left:55%"><span class="knob">↔</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INCLUDED -->
+  <section id="included">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>What's included, room by room</h2>
+        <p class="lede">No surprises. Here's exactly what gets cleaned on a standard visit — deep cleans add the detail work on top.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Included by room">
+        <button class="tab" role="tab" aria-selected="true" data-tab="kitchen" id="tab-kitchen">Kitchen</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="bathroom" id="tab-bathroom">Bathrooms</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="living" id="tab-living">Bedrooms &amp; living</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="every" id="tab-every">Every visit</button>
+      </div>
+      <div class="tab-panel" role="tabpanel" aria-labelledby="tab-kitchen" id="tabPanel">
+        <div class="ph"><img id="tabImg" src="assets/kitchen2.jpg" alt="A bright, spotless kitchen with white cabinets and polished counters" loading="lazy" /></div>
+        <div class="check-card">
+          <h3 id="tabTitle">Kitchen</h3>
+          <ul id="tabList"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Booking takes three steps</h2>
+      </div>
+      <div class="steps">
+        <div class="stepc">
+          <span class="num">1</span>
+          <h3>Build your clean</h3>
+          <p>Choose your service, how often, and the extras you want using the builder above — it takes under a minute.</p>
+        </div>
+        <div class="stepc">
+          <span class="num">2</span>
+          <h3>Send it to Maria</h3>
+          <p>Copy your summary and message it to MTW. Maria confirms a time that suits you and answers any questions herself.</p>
+        </div>
+        <div class="stepc">
+          <span class="num">3</span>
+          <h3>Relax — we clean</h3>
+          <p>We arrive with all supplies and work through the checklist room by room. You come back to a home that feels brand new.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARIA -->
+  <section id="about">
+    <div class="wrap">
+      <div class="maria">
+        <div class="ph"><img src="assets/cleaner.jpg" alt="A professional cleaner smiling while wiping down a kitchen counter" loading="lazy" /></div>
+        <div>
+          <h2>Hi, I'm Maria</h2>
+          <p>I started MTW Cleaning Services here in Vancouver with one simple idea: clean every home the way I'd want my own cleaned — carefully, honestly, and down to the last detail.</p>
+          <p>When you book with MTW, you're booking with me. I plan every visit, I know every home on my schedule, and if something isn't right, I make it right. That's how we've earned a 4.9-star rating from the neighbours who trust us with their keys.</p>
+          <span class="sig">— Maria Macias, MTW Cleaning Services</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Rated 4.9 stars by Vancouver clients</h2>
+        <p class="lede">MTW's rating comes from 29 client reviews on Facebook Marketplace — here's what that rating is made of.</p>
+      </div>
+      <div class="rev-head">
+        <div>
+          <span class="big">4.9</span>
+          <div class="stars" aria-label="4.9 out of 5 stars">★★★★★</div>
+          <div style="color:var(--ink-3);font-weight:600;font-size:.9rem">29 reviews · Marketplace</div>
+        </div>
+        <p style="margin:0;flex:1;min-width:230px;color:var(--ink-2)">That 4.9 comes from real clients rating MTW on Facebook Marketplace — homeowners, renters moving out, and small workplaces across Vancouver and North Vancouver who booked, had their clean, and rated the result.</p>
+      </div>
+      <div class="themes">
+        <div class="theme">
+          <h3>Thorough, every time</h3>
+          <p>The detail is what clients mention most — corners, edges and the spots other cleaners skip are exactly where MTW starts.</p>
+        </div>
+        <div class="theme">
+          <h3>Move-outs done right</h3>
+          <p>Rental handovers are a specialty. Empty homes are left inspection-ready, the standard landlords and property managers expect.</p>
+        </div>
+        <div class="theme">
+          <h3>Easy to book, easy to trust</h3>
+          <p>Clients rebook because it stays simple: clear communication, on-time arrivals, and the same care on visit ten as on visit one.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AREAS + FAQ -->
+  <section id="faq">
+    <div class="wrap two-col">
+      <div>
+        <h2 style="margin-bottom:10px">Where we clean</h2>
+        <p class="lede">Based in Vancouver, serving homes and workplaces across the city and the North Shore.</p>
+        <div class="area-chips">
+          <span>Downtown Vancouver</span><span>Yaletown</span><span>Kitsilano</span><span>Mount Pleasant</span>
+          <span>Commercial Drive</span><span>East Vancouver</span><span>Point Grey</span><span>North Vancouver</span>
+          <span>Lower Lonsdale</span><span>Lynn Valley</span><span>Upper Lonsdale</span><span>Edgemont Village</span>
+        </div>
+        <p style="color:var(--ink-2);margin-top:18px">Don't see your neighbourhood? Ask — if we can get there, we'll clean there.</p>
+      </div>
+      <div>
+        <h2 style="margin-bottom:18px">Good questions</h2>
+        <details class="faq">
+          <summary>Do I need to provide cleaning supplies?</summary>
+          <div class="a">No. MTW brings all supplies and equipment. If you prefer specific products used in your home, just let Maria know when you book.</div>
+        </details>
+        <details class="faq">
+          <summary>How does booking work?</summary>
+          <div class="a">Build your clean above and send the summary to MTW. Maria will confirm a time and go over the details with you personally based on your space and the extras you picked — no obligation to book.</div>
+        </details>
+        <details class="faq">
+          <summary>Can I book the same cleaner every time?</summary>
+          <div class="a">Yes — for recurring visits we keep the same cleaner on your home whenever possible, so they learn exactly how you like things done.</div>
+        </details>
+        <details class="faq">
+          <summary>What if I'm moving and dates change?</summary>
+          <div class="a">Moves are unpredictable, we get it. Message MTW as soon as your dates shift and we'll rebook your move-in or move-out clean around your new key day.</div>
+        </details>
+        <details class="faq">
+          <summary>Do you clean offices and small businesses?</summary>
+          <div class="a">Yes — offices, clinics, salons and small workplaces across Vancouver and North Vancouver, one-off or on a recurring schedule, including evenings and weekends.</div>
+        </details>
+        <details class="faq">
+          <summary>What if something isn't cleaned the way I wanted?</summary>
+          <div class="a">Tell Maria within 24 hours and we'll come back and re-clean that area. Your home should feel right when you walk in — that's the standard.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="wrap">
+    <div class="cta">
+      <h2>Your cleanest week starts here</h2>
+      <p>Build your clean in under a minute and send it to Maria — she'll take it from there.</p>
+      <a class="btn" href="#builder">Build your clean</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><b>MTW Cleaning Services</b> · Vancouver &amp; North Vancouver, BC</span>
+    <span>Residential · Deep · Move-In/Out · Commercial</span>
+    <span>Sample homepage preview</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s, c){ return (c||document).querySelector(s); };
+  var $$ = function(s, c){ return Array.prototype.slice.call((c||document).querySelectorAll(s)); };
+
+  /* sample bar */
+  var bar = $("#sampleBar");
+  $("#dismissBar").addEventListener("click", function(){ bar.style.display = "none"; });
+
+  /* mobile menu */
+  var burger = $("#burger"), menu = $("#mobileMenu");
+  burger.addEventListener("click", function(){
+    var open = menu.classList.toggle("open");
+    burger.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  $$("a", menu).forEach(function(a){ a.addEventListener("click", function(){ menu.classList.remove("open"); burger.setAttribute("aria-expanded","false"); }); });
+
+  /* ---------- quote builder ---------- */
+  var state = { service:"Residential", freq:"One-time", beds:2, baths:1, addons:[] };
+
+  var includesByService = {
+    "Residential": ["Kitchen counters, sink & appliance exteriors","Bathrooms scrubbed & sanitized","All floors vacuumed & mopped","Dusting, mirrors & touch-points"],
+    "Deep Clean": ["Everything in a standard clean, plus:","Inside oven & fridge (on request)","Baseboards, vents & ceiling fans","Grout, fixtures & detail scrubbing"],
+    "Move-In / Move-Out": ["Full empty-home clean, top to bottom","Inside all cupboards & closets","Inside all appliances","Walls spot-cleaned, floors finished"],
+    "Commercial": ["Desks & work surfaces wiped down","Washrooms cleaned & restocked check","Glass, doors & touch-points","Floors vacuumed & mopped, bins emptied"]
+  };
+  var baseHours = { "Residential":[1.5,2.5], "Deep Clean":[3,4.5], "Move-In / Move-Out":[3.5,5], "Commercial":[2,3] };
+
+  function estimate(){
+    var b = baseHours[state.service].slice();
+    var extraRooms = Math.max(0, state.beds - 2) * 0.5 + Math.max(0, state.baths - 1) * 0.5;
+    b[0] += extraRooms; b[1] += extraRooms;
+    var addonTime = state.addons.length * 0.35;
+    b[0] += addonTime; b[1] += addonTime;
+    function fmt(n){ return (Math.round(n*2)/2).toString().replace(".5","½"); }
+    return "About " + fmt(b[0]) + "–" + fmt(b[1]) + " hours";
+  }
+
+  function render(){
+    $("#sumService").textContent = state.service;
+    $("#sumFreq").textContent = state.freq;
+    $("#sumSpace").textContent = state.service === "Commercial" ? state.beds + " areas · " + state.baths + " washrooms" : state.beds + " bed · " + state.baths + " bath";
+    $("#sumAddons").textContent = state.addons.length ? state.addons.join(", ") : "None";
+    $("#sumTime").textContent = estimate();
+    $("#bedsOut").textContent = state.beds;
+    $("#bathsOut").textContent = state.baths;
+    var ul = $("#sumIncludes");
+    ul.innerHTML = "";
+    includesByService[state.service].forEach(function(t){
+      var li = document.createElement("li"); li.textContent = t; ul.appendChild(li);
+    });
+    $("#copiedMsg").textContent = "";
+  }
+
+  function singleSelect(containerSel, key, attr){
+    var box = $(containerSel);
+    $$("button", box).forEach(function(btn){
+      btn.addEventListener("click", function(){
+        $$("button", box).forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+        btn.setAttribute("aria-pressed","true");
+        state[key] = btn.getAttribute(attr);
+        render();
+      });
+    });
+  }
+  singleSelect("#svcChips","service","data-service");
+  singleSelect("#freqChips","freq","data-freq");
+
+  $$("#addonChips button").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var name = btn.getAttribute("data-addon");
+      var on = btn.getAttribute("aria-pressed") === "true";
+      btn.setAttribute("aria-pressed", on ? "false" : "true");
+      if(on){ state.addons = state.addons.filter(function(a){ return a !== name; }); }
+      else { state.addons.push(name); }
+      render();
+    });
+  });
+
+  $$(".stepper button").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var key = btn.getAttribute("data-step");
+      var dir = parseInt(btn.getAttribute("data-dir"), 10);
+      var max = key === "beds" ? 6 : 5;
+      state[key] = Math.min(max, Math.max(key === "beds" ? 0 : 1, state[key] + dir));
+      render();
+    });
+  });
+
+  /* service card buttons preselect + scroll */
+  $$("[data-goto-service]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var svc = btn.getAttribute("data-goto-service");
+      $$("#svcChips button").forEach(function(b){
+        var match = b.getAttribute("data-service") === svc;
+        b.setAttribute("aria-pressed", match ? "true" : "false");
+        if(match) state.service = svc;
+      });
+      render();
+      document.getElementById("builder").scrollIntoView({ behavior:"smooth" });
+    });
+  });
+
+  /* copy booking request */
+  $("#copyBtn").addEventListener("click", function(){
+    var lines = [
+      "Hi Maria! I'd like to book a clean with MTW Cleaning Services.",
+      "",
+      "Service: " + state.service,
+      "Frequency: " + state.freq,
+      "Space: " + $("#sumSpace").textContent,
+      "Extras: " + (state.addons.length ? state.addons.join(", ") : "None"),
+      "Estimated time: " + estimate(),
+      "",
+      "Please let me know your availability. Thank you!"
+    ];
+    var text = lines.join("\n");
+    var done = function(){ $("#copiedMsg").textContent = "✓ Copied — paste it into a message to MTW to book."; };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){ fallbackCopy(text); done(); });
+    } else { fallbackCopy(text); done(); }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement("textarea");
+    ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); } catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* commercial labels for steppers */
+  var bedLab = $("#bedLab"), bathLab = $("#bathLab");
+  function syncLabels(){
+    var commercial = state.service === "Commercial";
+    bedLab.textContent = commercial ? "Work areas" : "Bedrooms";
+    bathLab.textContent = commercial ? "Washrooms" : "Bathrooms";
+  }
+  $$("#svcChips button").forEach(function(b){ b.addEventListener("click", syncLabels); });
+
+  render(); syncLabels();
+
+  /* ---------- before / after slider ---------- */
+  var ba = $("#baSlider"), after = $("#baAfter"), handle = $("#baHandle"), afterImg = $("#baAfterImg");
+  function sizeAfterImg(){ afterImg.style.width = ba.offsetWidth + "px"; afterImg.style.height = ba.offsetHeight + "px"; }
+  function setBA(pct){
+    pct = Math.max(4, Math.min(96, pct));
+    after.style.width = pct + "%";
+    handle.style.left = pct + "%";
+    ba.setAttribute("aria-valuenow", Math.round(pct));
+  }
+  function pctFromEvent(e){
+    var r = ba.getBoundingClientRect();
+    var x = (e.touches ? e.touches[0].clientX : e.clientX) - r.left;
+    return x / r.width * 100;
+  }
+  var dragging = false;
+  ba.addEventListener("pointerdown", function(e){ dragging = true; setBA(pctFromEvent(e)); });
+  window.addEventListener("pointermove", function(e){ if(dragging) setBA(pctFromEvent(e)); });
+  window.addEventListener("pointerup", function(){ dragging = false; });
+  ba.addEventListener("keydown", function(e){
+    var now = parseFloat(ba.getAttribute("aria-valuenow")) || 55;
+    if(e.key === "ArrowLeft"){ setBA(now - 4); e.preventDefault(); }
+    if(e.key === "ArrowRight"){ setBA(now + 4); e.preventDefault(); }
+  });
+  window.addEventListener("resize", sizeAfterImg);
+  sizeAfterImg();
+
+  /* ---------- included tabs ---------- */
+  var tabData = {
+    kitchen: {
+      title:"Kitchen", img:"assets/kitchen2.jpg",
+      alt:"A bright, spotless kitchen with white cabinets and polished counters",
+      items:["Counters & backsplash wiped and disinfected","Sink scrubbed and polished","Stovetop & appliance exteriors cleaned","Microwave cleaned inside and out","Cabinet fronts spot-cleaned","Floors vacuumed and mopped","Bin emptied, liner replaced","Fridge exterior & handles wiped"]
+    },
+    bathroom: {
+      title:"Bathrooms", img:"assets/bathroom.png",
+      alt:"A spotless white bathroom with a glass shower and gleaming fixtures after a deep clean",
+      items:["Toilet scrubbed & sanitized inside and out","Shower & tub scrubbed, glass polished","Mirrors cleaned streak-free","Sink, taps & fixtures polished","Counters & tiles wiped down","Floors hand-finished around fixtures","Bins emptied","Towels straightened & replaced on request"]
+    },
+    living: {
+      title:"Bedrooms & living areas", img:"assets/living.jpg",
+      alt:"A freshly cleaned Vancouver condo living room with floor-to-ceiling windows overlooking the marina",
+      items:["All surfaces dusted — shelves, frames, sills","Floors vacuumed, including under furniture edges","Hard floors mopped","Mirrors & glass polished","Beds made, linens changed on request","Cushions & throws straightened","Light switches & handles wiped","Bins emptied throughout"]
+    },
+    every: {
+      title:"On every single visit", img:"assets/cleaner.jpg",
+      alt:"An MTW cleaner smiling while wiping down a kitchen counter",
+      items:["All MTW supplies & equipment included","Room-by-room checklist, every visit","Touch-points disinfected — handles, switches, remotes","Floors finished last, so nothing is tracked through","Final walk-through before we leave","Same cleaner for recurring visits, whenever possible","Message Maria directly if anything needs a second look","Flexible rescheduling for regular clients"]
+    }
+  };
+  var tabImg = $("#tabImg"), tabTitle = $("#tabTitle"), tabList = $("#tabList"), tabPanel = $("#tabPanel");
+  var checkSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>';
+  function showTab(key){
+    var d = tabData[key];
+    tabImg.src = d.img; tabImg.alt = d.alt;
+    tabTitle.textContent = d.title;
+    tabPanel.setAttribute("aria-labelledby", "tab-" + key);
+    tabList.innerHTML = "";
+    d.items.forEach(function(t){
+      var li = document.createElement("li");
+      li.innerHTML = checkSvg + "<span></span>";
+      li.querySelector("span").textContent = t;
+      tabList.appendChild(li);
+    });
+  }
+  $$(".tab").forEach(function(tab){
+    tab.addEventListener("click", function(){
+      $$(".tab").forEach(function(t){ t.setAttribute("aria-selected","false"); });
+      tab.setAttribute("aria-selected","true");
+      showTab(tab.getAttribute("data-tab"));
+    });
+  });
+  showTab("kitchen");
+
+  /* back to top */
+  var toTop = $("#toTop");
+  window.addEventListener("scroll", function(){
+    toTop.classList.toggle("show", window.scrollY > 700);
+  }, { passive:true });
+  toTop.addEventListener("click", function(){ window.scrollTo({ top:0, behavior:"smooth" }); });
+})();
+</script>
+</body>
+</html>
